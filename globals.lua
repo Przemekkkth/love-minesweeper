@@ -1,0 +1,20 @@
+GRID_SIZE = 8
+CELL_SIZE = 48
+STATS_MINE_COUNT = 10
+RESTART_COOLDOWN_DURATION = 1.5
+CELL_HIDDEN_COLOR = {100/255, 100/255, 100/255}
+CELL_REVEALED_COLOR = {125/255, 125/255, 125/255}
+CELL_FLAG_COLOR = {200/255, 50/255, 50/255}
+CELL_MINE_COLOR = {25/255, 25/255, 25/255}
+CELL_TEXT_COLOR = {0, 0, 1}
+CELL_OUTLINE_COLOR = CELL_MINE_COLOR
+
+CELL_STATES = {
+    Hidden = 0,
+    FLagged = 1,
+    Revealed = 2
+}
+
+CELL_TEXT_SIZE = 45
+DEFAULT_FONT = love.graphics.newFont('assets/fonts/Super Meatball.ttf', CELL_TEXT_SIZE)
+BIG_FONT = love.graphics.newFont('assets/fonts/Super Meatball.ttf', 2*CELL_TEXT_SIZE)
